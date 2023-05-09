@@ -26,8 +26,8 @@ curl -O https://raw.githubusercontent.com/minio/operator/master/helm-releases/op
 curl -O https://raw.githubusercontent.com/minio/operator/master/helm-releases/tenant-5.0.4.tgz
 ```
 
-Install operator with Helm
-Install tenant with Helm
+* Install operator with Helm
+* Install tenant with Helm
 
 ### Create and apply yaml Files
 
