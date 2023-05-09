@@ -31,13 +31,13 @@ Install tenant with Helm
 
 ### Create and apply yaml Files
 
-Create service.yaml, operator.yaml, console-secret.yaml
-kubectl apply each
+* Create service.yaml, operator.yaml, console-secret.yaml
+* kubectl apply each
 
 ### Deploy a Tenant
 
-Helm command
-Expose tenant service for Console UI
+* Helm command
+* Expose tenant service for Console UI
 
 ### Access Operator and Console UIs
 
